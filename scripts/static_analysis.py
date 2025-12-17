@@ -12,7 +12,7 @@ colors = {'original': 'tab:blue', 'AI-generated refactored version': 'tab:orange
 
 fig, ax = plt.subplots(figsize=(10,6))
 
-ax.bar(x - width/2, df['original'], width, label='Original', color=colors['original'])
+ax.bar(x - width/2, df['original'], width, label='original', color=colors['original'])
 ax.bar(x + width/2, df['AI-generated refactored version'], width, label='AI-generated refactored version', color=colors['AI-generated refactored version'])
 
 ax.set_xticks(x)
@@ -33,7 +33,7 @@ fig.legend(
     loc='lower center',
     bbox_to_anchor=(0.5, 0.02),
     ncol=2,
-    frameon=True,
+    frameon=False,
     edgecolor='black',
     fontsize=9
 )

@@ -31,7 +31,7 @@ for version in versiones:
         ax.plot(
             grupo['measurement_index'],
             grupo['energy_pkg_consumption'],
-            label=f"{version}, pkg",
+            label=f"{version}, power/energy-pkg/",
             color=pkg_color,
             linestyle='--',
             marker='x'
@@ -39,7 +39,7 @@ for version in versiones:
         ax.plot(
             grupo['measurement_index'],
             grupo['energy_cores_consumption'],
-            label=f"{version}, cores",
+            label=f"{version}, power/energy-cores/",
             color=cores_color,
             linestyle='-',
             marker='o'
@@ -73,7 +73,7 @@ ax.set_ylabel('Energy Consumption (J)')
 ax.set_title('Energy consumption: Comparing original vs AI-generated refactored version')
 
 ax.legend(fontsize=8, loc='upper center', bbox_to_anchor=(0.5, -0.22),
-          ncol=2, frameon=True, edgecolor='black')
+          ncol=2, frameon=False, edgecolor='black')
 
 ax.grid(True, linestyle=':', linewidth=0.5)
 plt.tight_layout()
